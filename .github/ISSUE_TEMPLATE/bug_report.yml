@@ -1,0 +1,36 @@
+name: Bug report / 버그 신고
+description: Something doesn't work as expected. / 예상대로 동작하지 않을 때
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public. Do not paste private email content. / 이슈는 공개됩니다. 개인 메일 본문을 붙여 넣지 마세요.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened? / 무슨 일이 있었나요?
+      description: Steps to reproduce and what you expected. / 재현 순서와 기대한 결과
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: LetterLingo version / 버전
+      placeholder: "0.1.0"
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version / macOS 버전
+      placeholder: "macOS 27.2"
+  - type: input
+    id: languages
+    attributes:
+      label: Languages / 언어
+      description: Email language → your system language / 메일 언어 → 시스템 언어
+      placeholder: "English → Korean"
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or crash logs / 스크린샷이나 충돌 기록
+      description: Hide personal information first. / 개인정보는 가린 뒤 첨부해 주세요.
