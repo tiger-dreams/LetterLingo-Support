@@ -8,7 +8,7 @@ LetterLingo does not collect, store on servers, or share your personal data.
 
 - **Translation happens on your Mac.** LetterLingo uses Apple's on-device translation models. Email content and translations are not sent to us or to any third-party server.
 - **No email storage.** Email content and translations are kept only temporarily in the memory of the Mail extension to display them, and are not written to files.
-- **Outgoing mail is not modified.** Apple Mail lists an "Email modification" permission for this type of extension. LetterLingo does not change messages you send; it only adds translations while displaying messages you receive.
+- **Outgoing mail is not modified.** Apple Mail lists an "Email Modifications" permission for this type of extension. LetterLingo does not change messages you send; it only adds translations while displaying messages you receive.
 - **Settings and usage count stay on your Mac.** Your settings and the number of emails translated this month (for the free limit) are stored locally on your Mac.
 - **No analytics or tracking.** LetterLingo contains no analytics, advertising, or tracking code.
 - **Purchases are handled by Apple.** In-app purchases are processed by the App Store. We do not receive your payment information.
